@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Portal UC 10 - Estruturar comércio on-line</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar">
+<a class="brand" href="index.html">
+<span class="brand-mark">UC10</span>
+<span><strong>Comércio On-line</strong><small>Portal educacional</small></span>
+</a>
+<nav class="side-nav">
+<a class="nav-link active" href="index.html"><i data-lucide="home"></i><span>Portal</span></a><a class="nav-link" href="livro-aluno.html"><i data-lucide="book-open"></i><span>Livro do Aluno</span></a>
+<div class="nav-group">
+<button class="nav-group-title" data-bs-target="#slidesMenu" data-bs-toggle="collapse" type="button"><i data-lucide="presentation"></i><span>Slides</span></button>
+<div class="collapse" id="slidesMenu"><a class="nav-sublink" href="slides/aula01.html">Aula 01</a><a class="nav-sublink" href="slides/aula02.html">Aula 02</a><a class="nav-sublink" href="slides/aula03.html">Aula 03</a><a class="nav-sublink" href="slides/aula04.html">Aula 04</a><a class="nav-sublink" href="slides/aula05.html">Aula 05</a><a class="nav-sublink" href="slides/aula06.html">Aula 06</a><a class="nav-sublink" href="slides/aula07.html">Aula 07</a><a class="nav-sublink" href="slides/aula08.html">Aula 08</a><a class="nav-sublink" href="slides/aula09.html">Aula 09</a><a class="nav-sublink" href="slides/aula10.html">Aula 10</a><a class="nav-sublink" href="slides/aula11.html">Aula 11</a></div>
+</div>
+
+</nav>
+</aside>
+<main class="main-area">
+<section class="topbar">
+<div>
+<span class="eyebrow">Material oficial de curso técnico</span>
+<h1>UC 10 - Estruturar comércio on-line</h1>
+<p>Técnico em Marketing [A] | Turma MKT-N1 | Noite | 36h</p>
+</div>
+<button class="btn btn-outline-light" onclick="window.print()"><i data-lucide="printer"></i> Imprimir</button>
+<p class="student-note">Versão exclusiva para estudantes, sem acesso ao material docente. Dashboards aparecem apenas como recurso opcional nas aulas que exigem análise de indicadores.</p></section>
+<section class="panel-section">
+<div class="row g-3">
+<div class="col-md-3"><div class="metric-card"><span>Curso</span><strong>Técnico em Marketing [A]</strong></div></div>
+<div class="col-md-3"><div class="metric-card"><span>Unidade Curricular</span><strong>UC 10</strong></div></div>
+<div class="col-md-3"><div class="metric-card"><span>Carga horária</span><strong>36h</strong></div></div>
+<div class="col-md-3"><div class="metric-card"><span>Aulas no plano</span><strong>11</strong></div></div>
+</div>
+</section>
+<section class="panel-section prestashop-panel">
+<h3 class="section-title"><span>🛒</span>PrestaShop no Projeto Integrador</h3>
+<p>O PrestaShop será tratado como referência prática de plataforma de e-commerce para conectar planejamento, catálogo, experiência de navegação, meios de pagamento, entrega, marketing e acompanhamento da operação. A proposta não é transformar a UC em treinamento de ferramenta, mas usar a lógica do back office para aproximar o estudante de decisões reais de implantação.</p>
+<div class="table-responsive"><table class="table table-sm table-striped align-middle">
+<thead><tr><th>Área do PrestaShop</th><th>Uso profissional no curso</th><th>Decisão esperada do estudante</th></tr></thead>
+<tbody>
+<tr><td>Catálogo, produtos e categorias</td><td>Estruturar SKUs, descrições, imagens, marcas, fornecedores, atributos e características.</td><td>Definir padrão mínimo de cadastro antes da publicação.</td></tr>
+<tr><td>Estoque</td><td>Acompanhar quantidades, movimentos e disponibilidade para venda.</td><td>Evitar vender produto sem saldo confiável ou sem regra de reposição.</td></tr>
+<tr><td>Pedidos e clientes</td><td>Analisar status, histórico, atendimento, recompra e criação de pedido pelo back office quando necessário.</td><td>Registrar fluxo de atendimento e reduzir retrabalho manual.</td></tr>
+<tr><td>Módulos de pagamento e entrega</td><td>Configurar alternativas de pagamento, transportadoras, regras de frete e políticas comerciais.</td><td>Escolher opções compatíveis com margem, prazo e segurança.</td></tr>
+<tr><td>Temas, módulos e SEO</td><td>Avaliar responsividade, navegação, conteúdo, URLs, meta tags, banners e recursos de marketing.</td><td>Melhorar experiência sem perder controle operacional.</td></tr>
+</tbody>
+</table></div>
+<p><strong>Referências para estudo:</strong> documentação oficial do PrestaShop sobre <a href="https://docs.prestashop-project.org/v.9-documentation/user-guide/selling/managing-catalog" rel="noopener" target="_blank">catálogo</a>, <a href="https://docs.prestashop-project.org/v.8-documentation/user-guide/selling/managing-catalog/managing-stock" rel="noopener" target="_blank">estoque</a>, <a href="https://docs.prestashop-project.org/v.8-documentation/user-guide/browsing-front-office" rel="noopener" target="_blank">front office e pagamento</a> e <a href="https://prestashop.com/prestashop-offers/" rel="noopener" target="_blank">ofertas Classic e Hosted</a>.</p>
+</section>
+
+<section class="panel-section">
+<h3 class="section-title"><span>🔎</span>Busca e filtros</h3>
+<div class="row g-2">
+<div class="col-md-6"><input class="form-control" id="globalSearch" placeholder="Buscar por tema, entregável, indicador ou palavra-chave" type="search"/></div>
+<div class="col-md-3"><select class="form-select" id="lessonFilter"><option value="">Todas as aulas</option><option value="01">Aula 01</option><option value="02">Aula 02</option><option value="03">Aula 03</option><option value="04">Aula 04</option><option value="05">Aula 05</option><option value="06">Aula 06</option><option value="07">Aula 07</option><option value="08">Aula 08</option><option value="09">Aula 09</option><option value="10">Aula 10</option><option value="11">Aula 11</option></select></div>
+<div class="col-md-3"><select class="form-select" id="indicatorFilter"><option value="">Todos os indicadores</option><option value="1">Indicador 1</option><option value="2">Indicador 2</option><option value="3">Indicador 3</option></select></div>
+</div>
+</section>
+<section class="panel-section">
+<h3 class="section-title"><span>🧭</span>Identificação e matriz curricular</h3>
+<div class="table-responsive"><table class="table table-sm table-striped align-middle"><thead><tr><th>Campo</th><th>Informação</th></tr></thead><tbody><tr><td>Curso</td><td>Técnico em Marketing [A]</td></tr><tr><td>Unidade Curricular</td><td>UC 10 - Estruturar comércio on-line</td></tr><tr><td>Carga horária</td><td>36h</td></tr><tr><td>Quantidade de aulas</td><td>11</td></tr><tr><td>Ritmo</td><td>3,5h/dia</td></tr><tr><td>Tema gerador</td><td>Estruturar comércio on-line</td></tr><tr><td>Projeto Integrador</td><td>.</td></tr><tr><td>Estratégias metodológicas</td><td>Aula expositiva dialogada Aprendizagem baseada em problemas (PBL) Estudo de caso Design thinking Seminarios Oficinas praticas Laboratorio pratico Projeto integrador Resolucao de exercicios Ensino por competencias Portifolio</td></tr><tr><td>Recursos</td><td>Sala de aula convencional Laboratorio de informatica Biblioteca da unidade Laboratorio tecnico Projetor ou TV Internet Quadro branco Softwares ou ERP</td></tr><tr><td>Perfil da turma</td><td>Turma bastante participativa, com olhar crítico e criativo para desenvolvimento de atividades que envolvem integração entre outras áreas e possibilidades de ampliação dos conhecimentos prévios que possuem. São unidos e possuem uma boa reciprocidade.</td></tr></tbody></table></div>
+<h4>Competências derivadas dos indicadores do plano</h4>
+<div class="table-responsive"><table class="table table-sm table-striped align-middle"><thead><tr><th>Indicador</th><th>Competência de trabalho</th></tr></thead><tbody><tr><td>Planeja um comércio on-line, considerando diretrizes de gestão de comércio eletrônico.</td><td>Planejar a operação comercial digital com base em público-alvo, proposta de valor, canais, políticas comerciais e requisitos de gestão.</td></tr><tr><td>Constrói o comércio online, levando em conta o planejamento do negócio.</td><td>Construir a estrutura funcional do comércio on-line, organizando produtos, categorias, experiência de navegação, recursos digitais e processos de atendimento.</td></tr><tr><td>Monitora o comércio on-line de acordo com indicadores de gestão.</td><td>Monitorar o desempenho do comércio on-line por meio de indicadores, análise de dados, segurança operacional e melhoria contínua.</td></tr></tbody></table></div>
+<h4>Objetivos de aprendizagem extraídos do plano</h4>
+<ul><li>Compreender os fundamentos do comércio on-line e suas principais modalidades.</li><li>Identificar os elementos essenciais para estruturar uma loja virtual.</li><li>Planejar a organização de produtos, categorias, descrições, imagens e preços no ambiente digital.</li><li>Reconhecer a importância da experiência do usuário na navegação e no processo de compra.</li><li>Analisar formas de pagamento, meios de entrega e políticas comerciais aplicadas ao e-commerce.</li><li>Compreender estratégias básicas de divulgação, atendimento e relacionamento com clientes no comércio on-line.</li><li>Identificar ferramentas digitais que auxiliam na criação, gestão e acompanhamento de uma loja virtual.</li><li>Avaliar aspectos de segurança, confiabilidade e proteção de dados em operações de venda on-line.</li><li>Estruturar um modelo básico de comércio on-line considerando público-alvo, proposta de valor e canais de venda.</li><li>Aplicar conceitos de planejamento, organização e controle para viabilizar uma operação comercial digital.</li></ul>
+</section>
+<section class="panel-section">
+<h3 class="section-title"><span>🗂️</span>Sequência das aulas</h3>
+<div class="row g-3">
+<div class="col-md-6 col-xl-4" data-aula="01" data-indicador="1" data-search-item="">
+<div class="portal-card h-100">
+<div class="card-top">
+<span class="lesson-number">Aula 01</span>
+<span class="badge rounded-pill text-bg-primary">Indicador 1</span>
+</div>
+<h3>Fundamentos do Comércio On-line</h3>
+<p>Compreender os fundamentos do comércio on-line e suas principais modalidades até o final da aula.</p>
+<p class="small text-muted"><strong>Entregável:</strong> Mapa de modelos de e-commerce e canvas da operação digital</p>
+<div class="card-actions">
+<a class="btn btn-sm btn-primary" href="livro-aluno.html#aula01"><i data-lucide="book-open"></i> Aluno</a>
+<a class="btn btn-sm btn-outline-primary" href="slides/aula01.html"><i data-lucide="presentation"></i> Slides</a>
+
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4" data-aula="02" data-indicador="2" data-search-item="">
+<div class="portal-card h-100">
+<div class="card-top">
+<span class="lesson-number">Aula 02</span>
+<span class="badge rounded-pill text-bg-primary">Indicador 2</span>
+</div>
+<h3>Estruturação de uma Loja Virtual</h3>
+<p>Identificar os elementos essenciais para estruturar uma loja virtual até o final da aula.</p>
+<p class="small text-muted"><strong>Entregável:</strong> Arquitetura da loja virtual e matriz de categorias</p>
+<div class="card-actions">
+<a class="btn btn-sm btn-primary" href="livro-aluno.html#aula02"><i data-lucide="book-open"></i> Aluno</a>
+<a class="btn btn-sm btn-outline-primary" href="slides/aula02.html"><i data-lucide="presentation"></i> Slides</a>
+
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4" data-aula="03" data-indicador="3" data-search-item="">
+<div class="portal-card h-100">
+<div class="card-top">
+<span class="lesson-number">Aula 03</span>
+<span class="badge rounded-pill text-bg-primary">Indicador 3</span>
+</div>
+<h3>Experiência do Usuário na Navegação</h3>
+<p>Reconhecer a importância da experiência do usuário na navegação e no processo de compra até o final da aula.</p>
+<p class="small text-muted"><strong>Entregável:</strong> Relatório de teste de usabilidade e jornada do cliente</p>
+<div class="card-actions">
+<a class="btn btn-sm btn-primary" href="livro-aluno.html#aula03"><i data-lucide="book-open"></i> Aluno</a>
+<a class="btn btn-sm btn-outline-primary" href="slides/aula03.html"><i data-lucide="presentation"></i> Slides</a>
+
+<a class="btn btn-sm btn-outline-secondary optional-dashboard" href="dashboards/dashboard03.html"><i data-lucide="bar-chart-3"></i> Dashboard opcional</a></div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4" data-aula="04" data-indicador="3" data-search-item="">
+<div class="portal-card h-100">
+<div class="card-top">
+<span class="lesson-number">Aula 04</span>
+<span class="badge rounded-pill text-bg-primary">Indicador 3</span>
+</div>
+<h3>Meios de Pagamento e Políticas Comerciais</h3>
+<p>Analisar formas de pagamento, meios de entrega e políticas comerciais aplicadas ao e-commerce até o final da aula.</p>
+<p class="small text-muted"><strong>Entregável:</strong> Matriz de meios de pagamento, entrega e políticas comerciais</p>
+<div class="card-actions">
+<a class="btn btn-sm btn-primary" href="livro-aluno.html#aula04"><i data-lucide="book-open"></i> Aluno</a>
+<a class="btn btn-sm btn-outline-primary" href="slides/aula04.html"><i data-lucide="presentation"></i> Slides</a>
+
+<a class="btn btn-sm btn-outline-secondary optional-dashboard" href="dashboards/dashboard04.html"><i data-lucide="bar-chart-3"></i> Dashboard opcional</a></div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4" data-aula="05" data-indicador="1" data-search-item="">
+<div class="portal-card h-100">
+<div class="card-top">
+<span class="lesson-number">Aula 05</span>
+<span class="badge rounded-pill text-bg-primary">Indicador 1</span>
+</div>
+<h3>Planejamento de uma loja virtual</h3>
+<p>Planejar a organização de produtos e categorias em uma loja virtual, utilizando ferramentas digitais.</p>
+<p class="small text-muted"><strong>Entregável:</strong> Protótipo navegável da loja virtual planejada</p>
+<div class="card-actions">
+<a class="btn btn-sm btn-primary" href="livro-aluno.html#aula05"><i data-lucide="book-open"></i> Aluno</a>
+<a class="btn btn-sm btn-outline-primary" href="slides/aula05.html"><i data-lucide="presentation"></i> Slides</a>
+
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4" data-aula="06" data-indicador="2" data-search-item="">
+<div class="portal-card h-100">
+<div class="card-top">
+<span class="lesson-number">Aula 06</span>
+<span class="badge rounded-pill text-bg-primary">Indicador 2</span>
+</div>
+<h3>Experiência do usuário no e-commerce</h3>
+<p>Reconhecer a importância da experiência do usuário na navegação e no processo de compra.</p>
+<p class="small text-muted"><strong>Entregável:</strong> Checklist de experiência do usuário e plano de melhorias</p>
+<div class="card-actions">
+<a class="btn btn-sm btn-primary" href="livro-aluno.html#aula06"><i data-lucide="book-open"></i> Aluno</a>
+<a class="btn btn-sm btn-outline-primary" href="slides/aula06.html"><i data-lucide="presentation"></i> Slides</a>
+
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4" data-aula="07" data-indicador="3" data-search-item="">
+<div class="portal-card h-100">
+<div class="card-top">
+<span class="lesson-number">Aula 07</span>
+<span class="badge rounded-pill text-bg-primary">Indicador 3</span>
+</div>
+<h3>Meios de pagamento e segurança</h3>
+<p>Analisar formas de pagamento e aspectos de segurança em operações de e-commerce.</p>
+<p class="small text-muted"><strong>Entregável:</strong> Procedimento de segurança em pagamentos e tratamento de dados</p>
+<div class="card-actions">
+<a class="btn btn-sm btn-primary" href="livro-aluno.html#aula07"><i data-lucide="book-open"></i> Aluno</a>
+<a class="btn btn-sm btn-outline-primary" href="slides/aula07.html"><i data-lucide="presentation"></i> Slides</a>
+
+<a class="btn btn-sm btn-outline-secondary optional-dashboard" href="dashboards/dashboard07.html"><i data-lucide="bar-chart-3"></i> Dashboard opcional</a></div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4" data-aula="08" data-indicador="1" data-search-item="">
+<div class="portal-card h-100">
+<div class="card-top">
+<span class="lesson-number">Aula 08</span>
+<span class="badge rounded-pill text-bg-primary">Indicador 1</span>
+</div>
+<h3>Marketing digital para e-commerce</h3>
+<p>Compreender estratégias básicas de marketing digital aplicadas ao comércio on-line.</p>
+<p class="small text-muted"><strong>Entregável:</strong> Plano de campanha de marketing digital integrado</p>
+<div class="card-actions">
+<a class="btn btn-sm btn-primary" href="livro-aluno.html#aula08"><i data-lucide="book-open"></i> Aluno</a>
+<a class="btn btn-sm btn-outline-primary" href="slides/aula08.html"><i data-lucide="presentation"></i> Slides</a>
+
+<a class="btn btn-sm btn-outline-secondary optional-dashboard" href="dashboards/dashboard08.html"><i data-lucide="bar-chart-3"></i> Dashboard opcional</a></div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4" data-aula="09" data-indicador="1" data-search-item="">
+<div class="portal-card h-100">
+<div class="card-top">
+<span class="lesson-number">Aula 09</span>
+<span class="badge rounded-pill text-bg-primary">Indicador 1</span>
+</div>
+<h3>Fundamentos do Comércio On-line</h3>
+<p>Identificar os elementos essenciais para estruturar uma loja virtual.</p>
+<p class="small text-muted"><strong>Entregável:</strong> Diagnóstico dos elementos essenciais da loja virtual</p>
+<div class="card-actions">
+<a class="btn btn-sm btn-primary" href="livro-aluno.html#aula09"><i data-lucide="book-open"></i> Aluno</a>
+<a class="btn btn-sm btn-outline-primary" href="slides/aula09.html"><i data-lucide="presentation"></i> Slides</a>
+
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4" data-aula="10" data-indicador="2" data-search-item="">
+<div class="portal-card h-100">
+<div class="card-top">
+<span class="lesson-number">Aula 10</span>
+<span class="badge rounded-pill text-bg-primary">Indicador 2</span>
+</div>
+<h3>Organização de Produtos em E-commerce</h3>
+<p>Planejar a organização de produtos, categorias, descrições, imagens e preços no ambiente digital.</p>
+<p class="small text-muted"><strong>Entregável:</strong> Cadastro simulado de produtos, categorias, preços e imagens</p>
+<div class="card-actions">
+<a class="btn btn-sm btn-primary" href="livro-aluno.html#aula10"><i data-lucide="book-open"></i> Aluno</a>
+<a class="btn btn-sm btn-outline-primary" href="slides/aula10.html"><i data-lucide="presentation"></i> Slides</a>
+
+<a class="btn btn-sm btn-outline-secondary optional-dashboard" href="dashboards/dashboard10.html"><i data-lucide="bar-chart-3"></i> Dashboard opcional</a></div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4" data-aula="11" data-indicador="3" data-search-item="">
+<div class="portal-card h-100">
+<div class="card-top">
+<span class="lesson-number">Aula 11</span>
+<span class="badge rounded-pill text-bg-primary">Indicador 3</span>
+</div>
+<h3>Estratégias de Marketing Digital para E-commerce</h3>
+<p>Compreender estratégias básicas de divulgação, atendimento e relacionamento com clientes no comércio on-line.</p>
+<p class="small text-muted"><strong>Entregável:</strong> Portfólio final com campanha, indicadores e plano de relacionamento</p>
+<div class="card-actions">
+<a class="btn btn-sm btn-primary" href="livro-aluno.html#aula11"><i data-lucide="book-open"></i> Aluno</a>
+<a class="btn btn-sm btn-outline-primary" href="slides/aula11.html"><i data-lucide="presentation"></i> Slides</a>
+
+<a class="btn btn-sm btn-outline-secondary optional-dashboard" href="dashboards/dashboard11.html"><i data-lucide="bar-chart-3"></i> Dashboard opcional</a></div>
+</div>
+</div>
+</div>
+</section>
+<section class="panel-section">
+<h3 class="section-title"><span>📈</span>Dashboards opcionais</h3>
+<p>Use dashboards apenas quando a atividade solicitar leitura visual de indicadores, comparação de dados, simulação ERP/WMS ou tomada de decisão baseada em painel. Nas demais aulas, priorize planilhas, checklists, protótipos, matrizes e registros no portfólio.</p>
+<div class="dashboard-shortcuts"><a class="btn btn-outline-primary btn-sm me-2 mb-2" href="dashboards/dashboard03.html">Dashboard Aula 03</a><a class="btn btn-outline-primary btn-sm me-2 mb-2" href="dashboards/dashboard04.html">Dashboard Aula 04</a><a class="btn btn-outline-primary btn-sm me-2 mb-2" href="dashboards/dashboard07.html">Dashboard Aula 07</a><a class="btn btn-outline-primary btn-sm me-2 mb-2" href="dashboards/dashboard08.html">Dashboard Aula 08</a><a class="btn btn-outline-primary btn-sm me-2 mb-2" href="dashboards/dashboard10.html">Dashboard Aula 10</a><a class="btn btn-outline-primary btn-sm me-2 mb-2" href="dashboards/dashboard11.html">Dashboard Aula 11</a></div>
+</section>
+
+<section class="panel-section">
+<h3 class="section-title"><span>🚀</span>Projeto Integrador Evolutivo</h3>
+<div class="table-responsive"><table class="table table-sm table-striped align-middle pi-table"><thead><tr><th>Aula</th><th>Entregável</th><th>Competência</th><th>Relação com PI</th></tr></thead><tbody><tr><td>Aula 01</td><td>Mapa de modelos de e-commerce e canvas da operação digital</td><td>Planejar a operação comercial digital com base em público-alvo, proposta de valor, canais, políticas comerciais e requisitos de gestão.</td><td>Compõe o portfólio evolutivo da loja virtual e evidencia o indicador 1.</td></tr><tr><td>Aula 02</td><td>Arquitetura da loja virtual e matriz de categorias</td><td>Construir a estrutura funcional do comércio on-line, organizando produtos, categorias, experiência de navegação, recursos digitais e processos de atendimento.</td><td>Compõe o portfólio evolutivo da loja virtual e evidencia o indicador 2.</td></tr><tr><td>Aula 03</td><td>Relatório de teste de usabilidade e jornada do cliente</td><td>Monitorar o desempenho do comércio on-line por meio de indicadores, análise de dados, segurança operacional e melhoria contínua.</td><td>Compõe o portfólio evolutivo da loja virtual e evidencia o indicador 3.</td></tr><tr><td>Aula 04</td><td>Matriz de meios de pagamento, entrega e políticas comerciais</td><td>Monitorar o desempenho do comércio on-line por meio de indicadores, análise de dados, segurança operacional e melhoria contínua.</td><td>Compõe o portfólio evolutivo da loja virtual e evidencia o indicador 3.</td></tr><tr><td>Aula 05</td><td>Protótipo navegável da loja virtual planejada</td><td>Planejar a operação comercial digital com base em público-alvo, proposta de valor, canais, políticas comerciais e requisitos de gestão.</td><td>Compõe o portfólio evolutivo da loja virtual e evidencia o indicador 1.</td></tr><tr><td>Aula 06</td><td>Checklist de experiência do usuário e plano de melhorias</td><td>Construir a estrutura funcional do comércio on-line, organizando produtos, categorias, experiência de navegação, recursos digitais e processos de atendimento.</td><td>Compõe o portfólio evolutivo da loja virtual e evidencia o indicador 2.</td></tr><tr><td>Aula 07</td><td>Procedimento de segurança em pagamentos e tratamento de dados</td><td>Monitorar o desempenho do comércio on-line por meio de indicadores, análise de dados, segurança operacional e melhoria contínua.</td><td>Compõe o portfólio evolutivo da loja virtual e evidencia o indicador 3.</td></tr><tr><td>Aula 08</td><td>Plano de campanha de marketing digital integrado</td><td>Planejar a operação comercial digital com base em público-alvo, proposta de valor, canais, políticas comerciais e requisitos de gestão.</td><td>Compõe o portfólio evolutivo da loja virtual e evidencia o indicador 1.</td></tr><tr><td>Aula 09</td><td>Diagnóstico dos elementos essenciais da loja virtual</td><td>Planejar a operação comercial digital com base em público-alvo, proposta de valor, canais, políticas comerciais e requisitos de gestão.</td><td>Compõe o portfólio evolutivo da loja virtual e evidencia o indicador 1.</td></tr><tr><td>Aula 10</td><td>Cadastro simulado de produtos, categorias, preços e imagens</td><td>Construir a estrutura funcional do comércio on-line, organizando produtos, categorias, experiência de navegação, recursos digitais e processos de atendimento.</td><td>Compõe o portfólio evolutivo da loja virtual e evidencia o indicador 2.</td></tr><tr><td>Aula 11</td><td>Portfólio final com campanha, indicadores e plano de relacionamento</td><td>Monitorar o desempenho do comércio on-line por meio de indicadores, análise de dados, segurança operacional e melhoria contínua.</td><td>Compõe o portfólio evolutivo da loja virtual e evidencia o indicador 3.</td></tr></tbody></table></div>
+</section>
+<section class="panel-section">
+<h3 class="section-title"><span>🏅</span>Gamificação</h3>
+<p>O sistema de gamificação transforma evidências profissionais em progressão. A pontuação não substitui avaliação por competências; ela dá visibilidade a participação, entrega, colaboração e melhoria contínua.</p>
+<div class="table-responsive"><table class="table table-sm table-striped align-middle"><thead><tr><th>Elemento</th><th>Regra</th></tr></thead><tbody><tr><td>Sistema XP</td><td>10 XP por participação qualificada, 20 XP por exercício completo, 40 XP por mini projeto, 60 XP por entrega revisada com melhoria documentada.</td></tr><tr><td>Medalhas</td><td>Mestre do Inventário, Analista de Estoques, Especialista ABC, Gestor Lean, Caçador de Divergências, Arquiteto de Loja Virtual, Guardião da Segurança Digital.</td></tr><tr><td>Ranking</td><td>Ranking por equipe, atualizado por aula, com pontuação por evidência e bônus por colaboração entre grupos.</td></tr><tr><td>Missões</td><td>Diagnosticar problema, calcular indicador, construir artefato, apresentar decisão e revisar com feedback.</td></tr><tr><td>Conquistas</td><td>Sequência de entregas no prazo, melhoria após feedback, uso responsável de IA, painel de indicadores quando necessário e portfólio completo.</td></tr></tbody></table></div>
+</section>
+<section class="panel-section">
+<h3 class="section-title"><span>🏁</span>Casos integradores finais</h3>
+<p>Os casos finais exigem aplicação integrada de toda a UC. O estudante deve usar os artefatos produzidos aula a aula e demonstrar tomada de decisão profissional.</p>
+<div class="table-responsive"><table class="table table-sm table-striped align-middle"><thead><tr><th>Caso</th><th>Desafio</th></tr></thead><tbody><tr><td>Caso Integrador 1 - E-commerce</td><td>A loja virtual precisa sair de protótipo para operação. O grupo deve definir proposta de valor, catálogo, categorias, UX, meios de pagamento, política comercial, campanha, indicadores e painel de indicadores quando necessário.</td></tr><tr><td>Caso Integrador 2 - Centro de Distribuição</td><td>Um CD passa a atender pedidos on-line e precisa alinhar estoque, separação, inventário, divergências, prazo, ruptura e integração com plataforma de venda.</td></tr><tr><td>Caso Integrador 3 - Operador Logístico</td><td>Um 3PL oferece fulfillment para lojistas digitais. O desafio é criar processo de onboarding, SLA, WMS, relatórios, tratamento de divergências e indicadores para clientes.</td></tr></tbody></table></div>
+<p><strong>Entregável final:</strong> portfólio com loja estruturada, justificativas, planilhas, simulações ERP/WMS, painéis de indicadores quando necessário, campanha, critérios de segurança e plano de melhoria.</p>
+</section>
+</main>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard Aula 08 - Marketing digital para e-commerce</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <main class="dashboard-page">
+    <section class="topbar">
+      <div>
+        <span class="eyebrow">Dashboard com Chart.js</span>
+        <h1>Aula 08 - Marketing digital para e-commerce</h1>
+        <p>Indicadores de giro, cobertura, acuracidade, ruptura, divergências, valor em estoque e inventários.</p>
+      </div>
+      <a class="btn btn-outline-light" href="../index.html">Portal</a>
+    </section>
+    <section class="panel-section">
+      <div class="row g-3 kpi-grid">
+        <div class="col-6 col-lg-3"><div class="metric-card"><span>Giro</span><strong>3.54</strong></div></div><div class="col-6 col-lg-3"><div class="metric-card"><span>Cobertura</span><strong>26</strong></div></div><div class="col-6 col-lg-3"><div class="metric-card"><span>Acuracidade</span><strong>92</strong></div></div><div class="col-6 col-lg-3"><div class="metric-card"><span>Ruptura</span><strong>5.5</strong></div></div><div class="col-6 col-lg-3"><div class="metric-card"><span>Divergências</span><strong>30</strong></div></div><div class="col-6 col-lg-3"><div class="metric-card"><span>Valor em estoque</span><strong>R$ 84.400,00</strong></div></div><div class="col-6 col-lg-3"><div class="metric-card"><span>Inventários</span><strong>2</strong></div></div>
+      </div>
+    </section>
+    <section class="panel-section">
+      <div class="row g-4">
+        <div class="col-lg-6"><div class="chart-card"><h3>Indicadores principais</h3><canvas id="kpiChart"></canvas></div></div>
+        <div class="col-lg-6"><div class="chart-card"><h3>Pedidos x ruptura</h3><canvas id="trendChart"></canvas></div></div>
+        <div class="col-lg-6"><div class="chart-card"><h3>Canais de venda</h3><canvas id="channelChart"></canvas></div></div>
+        <div class="col-lg-6"><div class="chart-card"><h3>Decisão gerencial</h3><p>Use o painel para identificar risco, priorizar ação e registrar evidência no Projeto Integrador.</p><p><strong>Entregável:</strong> Plano de campanha de marketing digital integrado</p></div></div>
+      </div>
+    </section>
+    <section class="panel-section">
+      <h3 class="section-title"><span>🖥️</span>Simulação ERP e WMS</h3>
+      <ul class="nav nav-tabs" role="tablist">
+        <li class="nav-item"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#produtos">Produtos</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#entradas">Entradas</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#saidas">Saídas</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#divergencias">Divergências</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#relatorios">Relatórios</button></li>
+      </ul>
+      <div class="tab-content sim-tabs">
+        <div class="tab-pane fade show active" id="produtos"><div class="table-responsive"><table class="table table-sm table-striped align-middle "><thead><tr><th>SKU</th><th>Descrição</th><th>Saldo</th><th>Preço</th><th>Status</th></tr></thead><tbody><tr><td>SKU-8001</td><td>Produto 1 - Marketing digital </td><td>115</td><td>R$ 40,90</td><td>Ativo</td></tr><tr><td>SKU-8002</td><td>Produto 2 - Marketing digital </td><td>126</td><td>R$ 47,90</td><td>Ativo</td></tr><tr><td>SKU-8003</td><td>Produto 3 - Marketing digital </td><td>137</td><td>R$ 54,90</td><td>Ativo</td></tr><tr><td>SKU-8004</td><td>Produto 4 - Marketing digital </td><td>148</td><td>R$ 61,90</td><td>Ativo</td></tr><tr><td>SKU-8005</td><td>Produto 5 - Marketing digital </td><td>159</td><td>R$ 68,90</td><td>Ativo</td></tr><tr><td>SKU-8006</td><td>Produto 6 - Marketing digital </td><td>170</td><td>R$ 75,90</td><td>Ativo</td></tr></tbody></table></div></div>
+        <div class="tab-pane fade" id="entradas"><div class="table-responsive"><table class="table table-sm table-striped align-middle "><thead><tr><th>Documento</th><th>Origem</th><th>Quantidade</th><th>Data</th><th>Status</th></tr></thead><tbody><tr><td>ENT-801</td><td>Fornecedor 1</td><td>28</td><td>2026-06-11</td><td>Conferido</td></tr><tr><td>ENT-802</td><td>Fornecedor 2</td><td>36</td><td>2026-06-12</td><td>Conferido</td></tr><tr><td>ENT-803</td><td>Fornecedor 3</td><td>44</td><td>2026-06-13</td><td>Conferido</td></tr><tr><td>ENT-804</td><td>Fornecedor 4</td><td>52</td><td>2026-06-14</td><td>Conferido</td></tr></tbody></table></div></div>
+        <div class="tab-pane fade" id="saidas"><div class="table-responsive"><table class="table table-sm table-striped align-middle "><thead><tr><th>Pedido</th><th>Canal</th><th>Quantidade</th><th>Data</th><th>Status</th></tr></thead><tbody><tr><td>PED-8001</td><td>Loja virtual</td><td>4</td><td>2026-06-15</td><td>Separado</td></tr><tr><td>PED-8002</td><td>Loja virtual</td><td>5</td><td>2026-06-16</td><td>Separado</td></tr><tr><td>PED-8003</td><td>Loja virtual</td><td>6</td><td>2026-06-17</td><td>Separado</td></tr><tr><td>PED-8004</td><td>Loja virtual</td><td>7</td><td>2026-06-18</td><td>Separado</td></tr></tbody></table></div></div>
+        <div class="tab-pane fade" id="divergencias"><div class="table-responsive"><table class="table table-sm table-striped align-middle "><thead><tr><th>ID</th><th>SKU</th><th>Diferença</th><th>Motivo</th><th>Ação</th></tr></thead><tbody><tr><td>DIV-801</td><td>SKU-8001</td><td>1</td><td>Saldo físico diferente do ERP</td><td>Investigar</td></tr><tr><td>DIV-802</td><td>SKU-8002</td><td>2</td><td>Saldo físico diferente do ERP</td><td>Investigar</td></tr><tr><td>DIV-803</td><td>SKU-8003</td><td>3</td><td>Saldo físico diferente do ERP</td><td>Investigar</td></tr><tr><td>DIV-804</td><td>SKU-8004</td><td>4</td><td>Saldo físico diferente do ERP</td><td>Investigar</td></tr></tbody></table></div></div>
+        <div class="tab-pane fade" id="relatorios"><p>Relatório esperado: comparar saldo físico, saldo sistêmico, pedidos pendentes, itens reservados, ruptura e valor em estoque. Registrar decisão e responsável pela correção.</p></div>
+      </div>
+    </section>
+  </main>
+  <script>window.dashboardData = {"aula": 8, "tema": "Marketing digital para e-commerce", "kpis": {"Giro": 3.54, "Cobertura": 26, "Acuracidade": 92, "Ruptura": 5.5, "Divergências": 30, "Valor em estoque": 84400, "Inventários": 2}, "series": {"meses": ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun"], "pedidos": [274, 318, 332, 382, 412, 458], "ruptura": [8.2, 7.6, 6.8, 6.1, 5.7, 4.6000000000000005], "canais": [50, 28, 18, 12]}};</script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="../js/script.js"></script>
+</body>
+</html>
